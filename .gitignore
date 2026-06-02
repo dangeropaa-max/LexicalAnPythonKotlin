@@ -1,0 +1,36 @@
+# Compiled files
+*.class
+*.jar
+*.log
+out/
+build/
+target/
+
+# IDE files
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Test files
+test_*.py
+*.pyc
+__pycache__/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Docker
+*.tar
